@@ -1,0 +1,25 @@
+{
+  "targets": {},
+  "game_data": {
+    "level": null,
+    "grid_size": 10,
+    "region_map": "1,1,1,1,0,0,0,0,0,0|1,1,1,1,1,1,3,2,2,0|1,4,4,4,3,3,3,2,2,2|1,4,1,4,6,6,3,5,1,1|1,1,1,4,6,5,5,5,5,1|8,8,1,4,6,5,7,5,1,1|8,8,1,1,6,7,7,5,1,1|9,8,8,1,6,1,7,7,7,1|9,8,8,1,1,1,1,1,1,1|9,9,9,9,9,9,9,9,9,9",
+    "solution_rowcol": "5|1|9|6|3|7|4|8|2|0",
+    "prefill_cell": null,
+    "rank": 5,
+    "tier": null,
+    "is_peak": null,
+    "is_special": null,
+    "is_hard": null,
+    "fingerprint": "10_fc32b7bb0c0e6903_hr180",
+    "difficulty_D": null,
+    "r1": 10,
+    "r2": 5,
+    "r3": 0,
+    "r4": 22,
+    "r5": 12,
+    "steps": 49,
+    "colors": null,
+    "solution_cells": "R1C6|R2C2|R3C10|R4C7|R5C4|R6C8|R7C5|R8C9|R9C3|R10C1"
+  }
+}
